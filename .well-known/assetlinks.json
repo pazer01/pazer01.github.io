@@ -1,0 +1,13 @@
+ [
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.pazer01.izsayfa",
+      "sha256_cert_fingerprints": [
+        "PLAY_IMZA_ANAHTARI_SHA256",
+        "73:59:49:6D:D3:69:FB:38:AD:CD:77:17:29:EB:85:46:A0:7A:D9:9A:43:65:49:72:45:30:88:7E:CE:E2:DC:EB"
+      ]
+    }
+  }
+]
